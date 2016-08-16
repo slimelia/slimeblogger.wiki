@@ -4,11 +4,7 @@ To run slimeblogger, you *must* first have the required packages. These are list
 
 Once you have the required packages, all you need to do is place your blogpost Markdown files in the ```slimeblogger/build/templates``` directory and execute ```slimeblogger/build/generatePages.py```. Your pages will be generated in the ```slimeblogger/public_html``` folder.
 
-## Blog Name Here?
-
-To customise the HTML of your blog, edit the ```slimeblogger/build/templates/site.mustache``` file. You can just edit the title and links, or you can completely rework your index page! Just be sure that you don't delete the mustache tags. Advanced designers may also wish to edit the ```slimeblogger/build/templates/blogpost.mustache``` template. You can also edit the CSS by editing the ```slimeblogger/public_html/style.css``` file.
-
-## Markdown formatting
+# Markdown formatting
 
 Web blog content is generated from Markdown blog post documents.
 All blog posts *MUST* contain a header on the first line.
@@ -18,3 +14,7 @@ Headers must follow this format:
 
 Dates *MUST* be written as yyyy-mm-dd format, using a separator that is **consistent** across **all** markdown blog documents.
 
+
+# Blog Name Here?
+
+To customise the HTML of your blog, edit the ```slimeblogger/build/templates/site.mustache``` file. You can just edit the title and links, or you can completely rework your index page! Just be sure that you don't delete the mustache tags. Advanced designers may also wish to edit the ```slimeblogger/build/templates/blogpost.mustache``` template. You can also edit the CSS by editing the ```slimeblogger/public_html/style.css``` file.
