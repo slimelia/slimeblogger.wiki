@@ -1,4 +1,6 @@
 # Quick Start
+To get slimeblogger, either clone this repo or download a zip [here](https://github.com/slimelia/slimeblogger/archive/refs/heads/master.zip).
+
 If you wish to see this tool in action, you can generate a sample blog!  
 Open your console to the `slimeblogger/build` directory and execute the `generatePage.py` file:
 ```sh
