@@ -6,7 +6,9 @@ Open your console to the `slimeblogger/build` directory and execute the `generat
 ```sh
 python generatePages.py
 ```
-If you receive an error about missing required libraries, see the [Requirements](#requirements) section below.
+All your blog files will be generated in the provided `public_html` file. Upload them to your website, Neocities, wherever!
+
+_If you receive an error about missing required libraries, see the [Requirements](#requirements) section below._
 
 ## Requirements
 Make sure you have the latest version of Python.
