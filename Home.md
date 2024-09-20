@@ -17,6 +17,7 @@ Open your console to the `slimeblogger/build` directory and run this command to 
 ```sh
 pip install -r requirements.txt
 ```
+If you encounter issues with the `tomllib` library, please ensure you have Python 3.11 or greater. This script is not compatible with old versions of Python.
 
 ## Config
 Open the `slimeblogger/build/config.toml` file and change the defaults. Below is the setup I would use for my own blog at [tilde.town/~slimelia](https://tilde.town/~slimelia):
