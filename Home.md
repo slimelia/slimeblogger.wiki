@@ -8,7 +8,7 @@ python generatePages.py
 ```
 All your blog files will be generated in the provided `public_html` file. Upload them to your website, Neocities, wherever!
 
-_If you receive an error about missing required libraries, see the [Requirements](#requirements) section below._
+⚠️ _If you receive an error about missing required libraries, see the [Requirements](#requirements) section below._
 
 ## Requirements
 Make sure you have the latest version of Python.
@@ -17,7 +17,7 @@ Open your console to the `slimeblogger/build` directory and run this command to 
 ```sh
 pip install -r requirements.txt
 ```
-If you encounter issues with the `tomllib` library, please ensure you have Python 3.11 or greater. This script is not compatible with old versions of Python.
+⚠️ _If you encounter issues with the `tomllib` library, please ensure you have Python 3.11 or greater. This script is not compatible with old versions of Python._
 
 ## Config
 Open the `slimeblogger/build/config.toml` file and change the defaults. Below is the setup I would use for my own blog at [tilde.town/~slimelia](https://tilde.town/~slimelia):
