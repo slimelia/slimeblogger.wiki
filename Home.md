@@ -1,27 +1,44 @@
-# How do I use this thing?!
+# Quick Start
+If you wish to see this tool in action, open your console to the `slimeblogger/build` directory and execute the `generatePage.py` file:
+```sh
+python generatePages.py
+```
+If you receive an error about missing required libraries, see the [Requirements](#requirements) section below.
 
-To run slimeblogger, you *must* first have the required packages. These are listed under [Required Packages](https://github.com/slimelia/slimeblogger#required-packages) in the readme. Please follow the installation instructions provided to you by these packages.  
+## Requirements
+Make sure you have the latest version of Python.
 
-Once you have the required packages, all you need to do is place your blogpost Markdown files in the ```slimeblogger/build/templates``` directory and execute ```slimeblogger/build/generatePages.py```. Your pages will be generated in the ```slimeblogger/public_html``` folder.
+Open your console to the `slimeblogger/build` directory and run this command to install requirements:
+```sh
+pip install -r requirements.txt
+```
 
-# Atom feed
-In the `build` directory there is the `config.toml` file. If you put the URL of your blog index here, an Atom feed will be generated. Leave blank to skip Atom feed generation.
+## Config
+Open the `slimeblogger/build/config.toml` file and change the defaults. Below is the setup I would use for my own blog at [tilde.town/~slimelia](https://tilde.town/~slimelia):
+```toml
+# The root URL for your blog - this is needed for Atom feeds.
+# Doesn't actually need to be the root of your entire website,
+# just the URL of the blog index page.
+#
+# If field is empty, Atom feed will not be generated.
 
-You can rename the title of your blog as it will appear in RSS readers in the `config.toml` file. The default is "My Cool Blog". Which is a rubbish title. Change that.
+rootURL = "https://tilde.town/~slimelia"
 
-The `atom.xml` file will be placed in the public_html folder. 
+## Title of blog as it will appear in Atom feed.
+title = "DIGITAL DEBUTANTE"
+```
 
-# Markdown formatting
+## Writing Posts
+Posts are in Markdown format, saved as `.md` files in `slimeblogger/build/posts`.
+The first line of your Markdown document must appear as follows:
+```
+@title Title Goes Here @author author_name_here @date yyyy-mm-dd
+```
+See the provided [sample posts](https://github.com/slimelia/slimeblogger/tree/master/build/posts) for further guidance.
 
-Web blog content is generated from Markdown blog post documents.
-All blog posts contain a header on the first line.
-Headers must follow this format:
+## Editing Header
+To edit the links in the navbar and the default _Blog Header Here_ title, edit the HTML in the `slimeblogger/build/templates/site.mustache` [file](https://github.com/slimelia/slimeblogger/blob/master/build/templates/site.mustache).
 
-`@title Title Goes Here @author author_name_here @date yyyy-mm-dd`
+## Custom CSS
+The default stylesheet is found in `slimeblogger/public_html`. Change this however you wish.
 
-Dates need to be written as yyyy-mm-dd format, using a `-` as a separator. 
-
-
-# Blog Name Here?
-
-To customise the HTML of your blog, edit the ```slimeblogger/build/templates/site.mustache``` file. You can just edit the title and links, or you can completely rework your index page! Just be sure that you don't delete the mustache tags. Advanced designers may also wish to edit the ```slimeblogger/build/templates/blogpost.mustache``` template. You can also edit the CSS by editing the ```slimeblogger/public_html/style.css``` file.
