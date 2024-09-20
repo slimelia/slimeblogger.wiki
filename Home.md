@@ -1,5 +1,5 @@
 # Quick Start
-If you wish to see this tool in action, you can generate a sample blog!
+If you wish to see this tool in action, you can generate a sample blog!  
 Open your console to the `slimeblogger/build` directory and execute the `generatePage.py` file:
 ```sh
 python generatePages.py
