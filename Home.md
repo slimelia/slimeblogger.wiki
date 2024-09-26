@@ -38,9 +38,12 @@ title = "DIGITAL DEBUTANTE"
 Posts are in Markdown format, saved as `.md` files in `slimeblogger/build/posts`.
 The first line of your Markdown document must appear as follows:
 ```
-@title Title Goes Here @author author_name_here @date yyyy-mm-dd
+@title Title Goes Here @author author_name_here @date yyyy-mm-ddThh:mm
 ```
 See the provided [sample posts](https://github.com/slimelia/slimeblogger/tree/master/build/posts) for further guidance.
+### Dates
+The date string can either be in the format of `yyyy-mm-dd` or `yyyy-mm-ddThh:mm`. For example, both `2024-05-12` and `2024-05-12T19:45` are valid. Time must be in 24hr format. The time is not displayed in posts, but is used to sort posts from the same date & for Atom feed fields. If no time is given, the time in the Atom feed will be 00:00.
+
 
 ## Editing Header
 To edit the links in the navbar and the default _Blog Header Here_ title, edit the HTML in the `slimeblogger/build/templates/site.mustache` [file](https://github.com/slimelia/slimeblogger/blob/master/build/templates/site.mustache).
